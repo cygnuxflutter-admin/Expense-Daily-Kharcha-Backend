@@ -39,6 +39,20 @@ app.use('/api/v1/transactions', require('./routes/transaction.route'));
 app.use('/api/v1/history', require('./routes/history.route'));
 app.use('/api/v1/settings', require('./routes/settings.route'));
 
+// App 2 Routes (v2)
+app.use('/api/v2/auth', require('./routes/v2/auth.route'));
+app.use('/api/v2/users', require('./routes/v2/user.route'));
+app.use('/api/v2/categories', require('./routes/v2/category.route'));
+app.use('/api/v2/payment_modes', require('./routes/v2/payment_mode.route'));
+app.use('/api/v2/wallet', require('./routes/v2/wallet.route'));
+app.use('/api/v2/dashboard', require('./routes/v2/dashboard.route'));
+app.use('/api/v2/reports', require('./routes/v2/report.route'));
+app.use('/api/v2/transactions', require('./routes/v2/transaction.route'));
+app.use('/api/v2/history', require('./routes/v2/history.route'));
+app.use('/api/v2/settings', require('./routes/v2/settings.route'));
+app.use('/api/v2/budget', require('./routes/v2/budget.route'));
+app.use('/api/v2/goal', require('./routes/v2/goal.route'));
+
 // Global error handler
 app.use((err, req, res, next) => {
   console.error('Unhandled error:', err);
